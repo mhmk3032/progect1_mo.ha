@@ -29,3 +29,11 @@ html { scroll-behavior: smooth; }
 .book-done i { font-size: 48px; color: #5fd68a; margin-bottom: 10px; }
 .book-done h3 { margin-bottom: 8px; }
 .book-done p { color: #A0A0B0; }
+
+/* Font: Poppins, with system fallbacks. Icons (Font Awesome <i>) are left alone. */
+body, h1, h2, h3, h4, h5, h6, p, a, li, ul, span, div, button, input, select, textarea, label, td, th, footer, header, section {
+  font-family: 'Poppins', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif !important;
+}
+i, .fa-solid, .fa-regular, .fa-brands, [class^="fa-"], [class*=" fa-"] { font-family: 'Font Awesome 6 Free', 'Font Awesome 6 Brands' !important; }
+.fa-brands { font-family: 'Font Awesome 6 Brands' !important; }
+h1, h2, h3 { letter-spacing: .3px; }
