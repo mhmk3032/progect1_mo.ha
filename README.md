@@ -46,4 +46,4 @@ This is a modern, high-performance, and fully responsive gym website designed fr
 
 1. **Clone the repository:**
    ```bash
-   git clone (https://mhmk3032.github.io/progect1_mo.ha/)
+   git clone https://github.com/mhmk3032/progect1_mo.ha.git
