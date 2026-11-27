@@ -1,0 +1,31 @@
+/* Additions only: animations and the booking form. Original design is unchanged. */
+html { scroll-behavior: smooth; }
+.header { transition: background-color .3s, box-shadow .3s; }
+.header.header-scrolled { background-color: rgba(18, 18, 60, 0.95); box-shadow: 0 2px 12px rgba(0,0,0,.4); }
+.reveal { opacity: 0; transform: translateY(28px); transition: opacity .7s ease, transform .7s ease; }
+.reveal.in { opacity: 1; transform: none; }
+.btn, .btn3 { cursor: pointer; transition: transform .2s, box-shadow .2s; }
+.btn:hover, .btn3:hover { transform: translateY(-2px); box-shadow: 0 6px 16px rgba(145,94,221,.45); }
+.to-top { position: fixed; right: 24px; bottom: 24px; width: 46px; height: 46px; border: 0; border-radius: 50%;
+  background: #915EDD; color: #fff; font-size: 18px; cursor: pointer; z-index: 2000;
+  opacity: 0; pointer-events: none; transform: translateY(12px); transition: opacity .3s, transform .3s; }
+.to-top.show { opacity: 1; pointer-events: auto; transform: none; }
+.book-modal { position: fixed; inset: 0; background: rgba(0,0,0,.7); display: none; align-items: center;
+  justify-content: center; z-index: 3000; padding: 16px; font-family: Arial, sans-serif; }
+.book-modal.open { display: flex; }
+.book-box { position: relative; background: #1E1E2A; color: #fff; width: 100%; max-width: 420px;
+  border-radius: 14px; padding: 28px; border: 1px solid #915EDD; box-shadow: 0 10px 40px rgba(0,0,0,.6); }
+.book-box h2 { margin-bottom: 18px; font-size: 22px; }
+.book-box label { display: block; margin-bottom: 14px; font-size: 14px; color: #A0A0B0; }
+.book-box input, .book-box select { display: block; width: 100%; margin-top: 6px; padding: 11px 12px;
+  border-radius: 8px; border: 1px solid #3a3a52; background: #121212; color: #fff; font-size: 15px; }
+.book-box input:focus, .book-box select:focus { outline: 2px solid #915EDD; }
+.book-error { min-height: 20px; color: #ff7b7b; font-size: 13px; margin-bottom: 8px; }
+.book-submit { width: 100%; padding: 12px; border: 0; border-radius: 8px; background: #915EDD; color: #fff;
+  font-size: 16px; cursor: pointer; }
+.book-close { position: absolute; top: 10px; right: 14px; border: 0; background: none; color: #A0A0B0;
+  font-size: 26px; cursor: pointer; }
+.book-done { text-align: center; padding: 10px 0; }
+.book-done i { font-size: 48px; color: #5fd68a; margin-bottom: 10px; }
+.book-done h3 { margin-bottom: 8px; }
+.book-done p { color: #A0A0B0; }
