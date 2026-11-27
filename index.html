@@ -1,13 +1,18 @@
-<html>
+<!DOCTYPE html>
+<html lang="en">
     <head>
-        <title>Web development</title>
+        <title>Mohamed Gym | Fitness Club</title>
+        <meta name="description" content="Dark neon fitness club website: modern equipment, expert trainers, nutrition plans and membership pricing.">
         <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
         <link rel="stylesheet" href="css/styel.css">
         <link rel="stylesheet" href="css/all.css">
+        <link rel="stylesheet" href="css/enhance.css">
+        <link rel="stylesheet" href="css/responsive.css">
     </head>
     <body>
         <!-- بسم الله الرحمن الرحيم -->
-         <div class="img-bkg-home">
+         <div class="img-bkg-home" id="home">
             <div class="overlay">
                   
             </div>   <!-- overlay -->
@@ -16,6 +21,7 @@
                 <i class="fa-solid fa-magnifying-glass i2"></i>
                 <textarea class="text1">
                 </textarea>
+                <button class="nav-toggle" aria-label="Menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
                 <ul class="ul-header">
                      <li><a class="line" href="#">Home</a></li>
                      <li><a class="line" href="#">About</a></li>
@@ -65,7 +71,7 @@
                 </div>  <!-- best -->
             </div>  <!-- parent -->
          </div><!-- second -->
-         <div class="third-page">
+         <div class="third-page" id="services">
             <h1 class="title_3">Our Services</h1>
             <div class="line2"></div>
                <div class="services  1">
@@ -182,7 +188,7 @@
                    </div>       
                </div>
          </div>    <!-- section_four -->
-         <div class="section_five">
+         <div class="section_five" id="about">
             <div class="content_about">
                 <h1 class="h_about">About Our Gym</h1>
                 <div class="line3"></div>
@@ -234,7 +240,7 @@
                <p>Open Hours 24/7</p>
             </div>
      </div> <!-- section_six -->
-     <div class="section_seven">
+     <div class="section_seven" id="prices">
          <h1 class="title1">Tabel Pricing</h1>
          <div class="line2"></div>
          <div class="price   n1">
@@ -284,7 +290,7 @@
         </span>
     </div> 
 </div>     <!-- section eight -->
-<h1 class="title1">Our team</h1>
+<h1 class="title1" id="team">Our team</h1>
       <div class="line1"></div>
 <div class="section_nine">
     <div class="team-container">
@@ -384,6 +390,7 @@
     </div>
     <p class="copy">&copy; 2026 Mohamed Gym. All Rights Reserved.</p>
 </div>
+    <script src="js/main.js"></script>
     </body>
 </html>
 <!--  -->
